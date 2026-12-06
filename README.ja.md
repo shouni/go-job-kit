@@ -1,7 +1,7 @@
 # ✍️ Go Job Kit
 
 [![CI](https://github.com/shouni/go-job-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/shouni/go-job-kit/actions/workflows/ci.yml)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen)](#)
+[![Status](https://img.shields.io/badge/Status-Archived-lightgrey)](#)
 [![Language](https://img.shields.io/badge/Language-Go-blue)](https://go.dev/)
 [![Go Version](https://img.shields.io/github/go-mod/go-version/shouni/go-job-kit)](https://go.dev/)
 [![GitHub tag (latest by date)](https://img.shields.io/github/v/tag/shouni/go-job-kit)](https://github.com/shouni/go-job-kit/tags)
@@ -9,6 +9,8 @@
 [![Go Reference](https://pkg.go.dev/badge/github.com/shouni/go-job-kit.svg)](https://pkg.go.dev/github.com/shouni/go-job-kit)
 
 [English](README.md) | 日本語
+
+> **アーカイブ済み（2026-12-06）。** 最後の利用者がジョブの状態を Firestore（`github.com/shouni/gcp-kit/jobstatus`）へ移しました。ページングは `github.com/shouni/go-utils/paging` に残っています。コードは読めて、公開済みの版も取得できますが、新しい版は出しません。
 
 ## 🚀 概要 (About) - 投入・記録・一覧。成果物のドメインには踏み込まない
 
